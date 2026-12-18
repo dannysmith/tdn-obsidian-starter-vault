@@ -1,0 +1,59 @@
+{
+  "plugin": "notebook-navigator",
+  "settings": {
+    "enableFolderNotes": true,
+    "folderNoteNamePattern": "Overview",
+    "useFrontmatterMetadata": true,
+    "frontmatterNameField": "title",
+    "previewProperties": ["description"],
+    "showTags": false,
+    "showFileIcons": false,
+    "folderIcons": {
+      "tasks": "list-checks",
+      "projects": "circle-dot",
+      "areas": "folder-open"
+    },
+    "vaultProfiles": [
+      {
+        "id": "default",
+        "propertyKeys": [
+          { "key": "status" },
+          { "key": "area" },
+          { "key": "projects", "showInNavigation": false },
+          { "key": "due", "showInNavigation": false },
+          { "key": "scheduled", "showInNavigation": false },
+          { "key": "defer-until", "showInNavigation": false }
+        ]
+      }
+    ],
+    "propertyIcons": {
+      "key:area": "folder-open",
+      "key:projects": "circle-dot",
+      "key:due": "flag",
+      "key:scheduled": "calendar",
+      "key:defer-until": "snowflake"
+    },
+    "propertyColors": {
+      "key:area": "oklch(0.6 0.13 180)",
+      "key:projects": "oklch(0.65 0.13 300)",
+      "key:status=inbox": "oklch(0.62 0.19 260)",
+      "key:status=planning": "oklch(0.62 0.19 260)",
+      "key:status=icebox": "oklch(0.7 0.13 255)",
+      "key:status=in-progress": "oklch(0.66 0.21 75)",
+      "key:status=paused": "oklch(0.72 0.13 70)",
+      "key:status=blocked": "oklch(0.58 0.19 25)",
+      "key:status=dropped": "oklch(0.62 0.15 25)",
+      "key:status=done": "oklch(0.62 0.17 155)"
+    },
+    "propertyGroupKey": "status",
+    "propertySortKey": "due",
+    "folderSortOverrides": {
+      "tasks": { "option": "property-asc", "propertyKey": "due" }
+    },
+    "folderAppearances": {
+      "tasks": { "groupBy": "property-desc:status", "showDate": false, "previewRows": 0 },
+      "projects": { "groupBy": "property:status", "showDate": false, "showTaskProgress": false },
+      "areas": { "mode": "compact", "groupBy": "property:status" }
+    }
+  }
+}

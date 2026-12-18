@@ -45,6 +45,7 @@ The [Taskdn plugin](https://community.obsidian.md/plugins/taskdn) renders wikili
 │   └── bases/          # Obsidian Bases definitions
 ├── Start Here.md       # Dashboard: today's tasks, board, active projects
 ├── example-note.md     # Demo of plugin features
+├── notebook-navigator-settings.json  # Settings to import into Notebook Navigator
 └── CLAUDE.md           # Instructions for AI assistants
 ```
 
@@ -68,9 +69,26 @@ The [Taskdn plugin](https://community.obsidian.md/plugins/taskdn) renders wikili
 - **Area** - Life area with status, description, its projects and tasks
 - **Trip Project** - Specialised project template for travel planning
 
+## Optional: Notebook Navigator
+
+[Notebook Navigator](https://github.com/johansan/notebook-navigator) replaces the file explorer with a folder tree and, beside it, a list of the notes in the selected folder. `notebook-navigator-settings.json` sets it up for this vault:
+
+- Clicking `tasks/`, `projects/` or `areas/` opens its Overview, and the Overview files are hidden from the list
+- Notes show their `title` rather than their file name
+- Each task shows its status, area, project and dates as pills, coloured like the [Taskdn desktop app](https://tdn.danny.is/desktop/overview)
+- Tasks are grouped by status and sorted by due date, projects are grouped by status with their description, and areas are split into active and archived
+
+To set it up:
+
+1. Go to **Settings → Community plugins**, click **Browse**, then install and enable Notebook Navigator
+2. In **Settings → Notebook Navigator → Advanced**, click **Import** next to "Import and export settings", then **Import from file**, and choose `notebook-navigator-settings.json` from this vault's folder
+3. Widen the left sidebar until the folder tree and the note list sit side by side
+
+Importing replaces Notebook Navigator's settings, so do it before changing any yourself.
+
 ## Optional: Folder Notes Plugin
 
-If you use the [Folder Notes](https://github.com/LostPaul/obsidian-folder-notes) plugin, you can make the Overview pages appear when clicking folders:
+If you'd rather keep Obsidian's own file explorer, the [Folder Notes](https://github.com/LostPaul/obsidian-folder-notes) plugin can make the Overview pages appear when clicking folders:
 
 1. Install Folder Notes from Community plugins
 2. In plugin settings, set **Folder note name** to `Overview`

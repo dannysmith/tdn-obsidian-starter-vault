@@ -1,2 +1,6 @@
 .obsidian/workspace*.json
 .DS_Store
+
+# No plugins ship with the vault: people install and switch on plugins themselves
+.obsidian/community-plugins.json
+.obsidian/plugins/
