@@ -75,16 +75,20 @@ The [Taskdn plugin](https://community.obsidian.md/plugins/taskdn) renders wikili
 
 - Clicking `tasks/`, `projects/` or `areas/` opens its Overview, and the Overview files are hidden from the list
 - Notes show their `title` rather than their file name
-- Each task shows its status, area, project and dates as pills, coloured like the [Taskdn desktop app](https://tdn.danny.is/desktop/overview)
 - Tasks are grouped by status and sorted by due date, projects are grouped by status with their description, and areas are split into active and archived
+- Each task shows its area, project, scheduled date and defer-until date as pills
+- With the [Taskdn plugin](#taskdn-plugin-optional) (0.3.1 or later), tasks also show a status checkbox and when they're due, projects show their progress, and areas show how many projects and tasks they have
 
 To set it up:
 
-1. Go to **Settings → Community plugins**, click **Browse**, then install and enable Notebook Navigator
-2. In **Settings → Notebook Navigator → Advanced**, click **Import** next to "Import and export settings", then **Import from file**, and choose `notebook-navigator-settings.json` from this vault's folder
-3. Widen the left sidebar until the folder tree and the note list sit side by side
+1. Set up the [Taskdn plugin](#taskdn-plugin-optional), and turn on **Style Notebook Navigator's file list** in its settings
+2. Go to **Settings → Community plugins**, click **Browse**, then install and enable Notebook Navigator
+3. In **Settings → Notebook Navigator → Advanced**, click **Import** next to "Import and export settings", then **Import from file**, and choose `notebook-navigator-settings.json` from this vault's folder
+4. Widen the left sidebar until the folder tree and the note list sit side by side
 
 Importing replaces Notebook Navigator's settings, so do it before changing any yourself.
+
+If you'd rather not use the Taskdn plugin, you can show `status` and `due` as pills instead: in **Settings → Notebook Navigator**, click **Configure property keys** and turn on **Show in list** for both.
 
 ## Optional: Folder Notes Plugin
 

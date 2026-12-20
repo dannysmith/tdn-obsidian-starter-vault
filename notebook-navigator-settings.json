@@ -17,10 +17,9 @@
       {
         "id": "default",
         "propertyKeys": [
-          { "key": "status" },
+          { "key": "status", "showInList": false },
           { "key": "area" },
           { "key": "projects", "showInNavigation": false },
-          { "key": "due", "showInNavigation": false },
           { "key": "scheduled", "showInNavigation": false },
           { "key": "defer-until", "showInNavigation": false }
         ]
